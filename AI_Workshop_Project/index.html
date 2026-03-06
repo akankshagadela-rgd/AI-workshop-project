@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Workshop Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>AI Bootcamp Registration & Study Planner</h1>
+</header>
+
+<div class="container">
+
+    <div class="box">
+        <h2>Workshop Registration</h2>
+
+        <input id="name" placeholder="Enter Name">
+        <input id="email" placeholder="Enter Email">
+        <input id="phone" placeholder="10 digit Phone">
+
+        <select id="topic">
+            <option value="">Select Topic</option>
+            <option>AI Basics</option>
+            <option>Web Development</option>
+            <option>Cyber Security</option>
+            <option>Machine Learning</option>
+        </select>
+
+        <button onclick="register()">Register</button>
+    </div>
+
+    <div class="box">
+        <h2>Study Planner</h2>
+
+        <input id="task" placeholder="Enter Study Task">
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="list"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

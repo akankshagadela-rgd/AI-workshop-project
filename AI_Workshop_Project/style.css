@@ -1,0 +1,83 @@
+
+body{
+font-family: Arial;
+background:#eef2ff;
+margin:0;
+}
+
+header{
+background:#4a6cf7;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+.container{
+display:flex;
+gap:20px;
+padding:20px;
+flex-wrap:wrap;
+}
+
+.box{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+flex:1;
+min-width:280px;
+}
+
+input,select,button{
+width:100%;
+padding:10px;
+margin-top:10px;
+}
+
+button{
+background:#4a6cf7;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:#2e4bd1;
+}
+/* 📱 Mobile screens */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 20px;
+    }
+
+    .container {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .box {
+        padding: 15px;
+    }
+
+    input, select, button {
+        font-size: 14px;
+    }
+}
+
+/* 📲 Tablet screens */
+@media (min-width: 601px) and (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
+
+/* 💻 Large screens */
+@media (min-width: 901px) {
+    .container {
+        flex-direction: row;
+    }
+}
